@@ -1,0 +1,2 @@
+timestamp,image_path,detection_type,class_id,class_name,confidence,bbox_x1,bbox_y1,bbox_x2,bbox_y2,bbox_width,bbox_height,bbox_center_x,bbox_center_y
+2025-08-06T17:30:00.756590,C:\Users\will-\OneDrive\Escritorio\insect_detector_project\uploads\images\20250806_173000_sss.jpg,insects,2,red spider,0.8773502707481384,33.0784797668457,0.0,215.89895629882812,199.58839416503906,182.82047653198242,199.58839416503906,124.48871803283691,99.79419708251953
